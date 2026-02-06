@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Yecla. Region de Murcia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700;900&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+            colors: {
+                "primary": "#7c3c3c",
+                "wine-red": "#7b3b3b",
+                "soft-teal": "#b9d7d9",
+                "muted-blue": "#668284",
+                "dark-charcoal": "#2a2829",
+                "deep-brown": "#493736",
+                "background-light": "#f7f6f6",
+                "background-dark": "#1d1515",
+        },
+        fontFamily: {
+                "display": ["Noto Serif", "serif"],
+                "sans": ["Noto Sans", "sans-serif"]
+        },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+        },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-sans text-dark-charcoal dark:text-gray-200">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full bg-white/90 dark:bg-dark-charcoal/90 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between h-20">
+<div class="flex items-center gap-3">
+<div class="text-wine-red">
+<span class="material-symbols-outlined text-4xl">castle</span>
+</div>
+<h1 class="font-display font-bold text-2xl tracking-tight text-dark-charcoal dark:text-white">Yecla Turismo</h1>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-wine-red transition-colors" href="#">Turismo</a>
+<a class="text-sm font-medium hover:text-wine-red transition-colors" href="#">Cultura</a>
+<a class="text-sm font-medium hover:text-wine-red transition-colors" href="#">Vino</a>
+<a class="text-sm font-medium hover:text-wine-red transition-colors" href="#">Historia</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-primary hover:bg-wine-red text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all shadow-md">
+                    Planifica tu Visita
+                </button>
+<div class="w-10 h-10 rounded-full bg-muted-blue flex items-center justify-center text-white cursor-pointer overflow-hidden border-2 border-white dark:border-gray-700">
+<span class="material-symbols-outlined">language</span>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[85vh] w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center bg-no-repeat" data-alt="The Basilica of the Purisima in Yecla at sunset" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqcedLLGvj4YWZhpfzt9tITYNRCCT6tc4CZA&s');">
+</div>
+<div class="relative h-full flex flex-col items-center justify-center text-center px-4 max-w-4xl mx-auto">
+<span class="text-soft-teal font-medium tracking-widest uppercase text-sm mb-4">Región del Altiplano</span>
+<h2 class="font-display text-5xl md:text-7xl font-black text-white leading-tight mb-6">
+                    Descubre Yecla: Tierra de Historia y Vino
+                </h2>
+<p class="text-lg md:text-xl text-gray-100 font-light mb-10 max-w-2xl">
+                    Explora el corazón del Altiplano, donde la tradición vinícola milenaria se encuentra con un patrimonio natural y cultural incomparable.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-wine-red hover:bg-primary text-white px-10 py-4 rounded-lg font-bold text-lg transition-transform hover:scale-105">
+                        Explorar Ahora
+                    </button>
+<button class="bg-white/10 hover:bg-white/20 backdrop-blur-md text-white border border-white/30 px-10 py-4 rounded-lg font-bold text-lg transition-all">
+                        Ver Video
+                    </button>
+</div>
+</div>
+</section>
+<!-- Main Features Section -->
+<section class="py-24 px-6 lg:px-12 bg-background-light dark:bg-background-dark">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div class="max-w-2xl">
+<h3 class="text-wine-red font-display font-bold text-xl mb-2">Esencia de Nuestra Tierra</h3>
+<h4 class="font-display text-4xl md:text-5xl font-bold text-dark-charcoal dark:text-white leading-tight">
+                            Atractivos Principales
+                        </h4>
+<div class="h-1.5 w-24 bg-wine-red mt-6"></div>
+</div>
+<p class="text-lg text-gray-600 dark:text-gray-400 max-w-sm">
+                        Sumérgete en las experiencias únicas que Yecla tiene para ofrecerte a través de sus rutas y tradiciones.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1: Wine Route -->
+<div class="group bg-white dark:bg-dark-charcoal rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 dark:border-gray-800">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute inset-0 bg-wine-red/10 group-hover:bg-transparent transition-colors z-10"></div>
+<img alt="Wine cellars in Yecla" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Beautiful vineyard rows during golden hour" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwb4qti5d-Y2Jexbj9-_4__zEhjZyKxkpw6bUOxWRAaqjdTkUT7iBRwpbCv5gEaoyF1v2qxP92U60FRzVIdMys1MuQvzLJ4CisydTLM5aZ-Fc9eI08Fd2Z1p7cvwaexPuTWMBAXl3EzMeSQTDyvZRjZJ9ycldpF2SFAFc8jLypnLNaBvdXtVeHJWMreCuw3Li1YDhIQLSWozZwHpPRpxmxqXWUDrfZLtKbBiuLe-5FB7g4N4xD2K4SxQq3hyQnM6l9SYGkYNrDa3_D"/>
+</div>
+<div class="p-8">
+<div class="text-wine-red mb-4">
+<span class="material-symbols-outlined text-4xl">wine_bar</span>
+</div>
+<h5 class="font-display text-2xl font-bold mb-3 text-dark-charcoal dark:text-white">Ruta del Vino</h5>
+<p class="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
+                                Descubre la cuna de la uva Monastrell. Visita nuestras bodegas centenarias y disfruta de catas exclusivas con denominación de origen.
+                            </p>
+<a class="inline-flex items-center text-wine-red font-bold hover:gap-2 transition-all" href="#">
+                                Saber más <span class="material-symbols-outlined ml-1">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 2: Monte Arabi -->
+<div class="group bg-white dark:bg-dark-charcoal rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 dark:border-gray-800">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute inset-0 bg-muted-blue/10 group-hover:bg-transparent transition-colors z-10"></div>
+<img alt="Nature park in Yecla" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Rugged mountain landscape with pine trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv6PS5uFdwebky01iFHe51Z-KfeWvbDU8LFGSQ9JsP3WgYaK4RJ61_NaDfWE27e7ylxRxdKhH9AaVXIdjgeAC2YAF6t7bAcNBEQwS-oyCu6lkrzMpzY_bn8cRxC8xstYEwqWituDx8HyP9B59H1Z5wqNbaEVLaDcAszXh4xgQ8Z3b5WncguAFIzNuRyWo2-w6JBWGBInDHDPrHshZTbm_zmHaxh7TClKOtogHEnFsoTGd12MX2ac3V4onxFFlj-MuP2JA6Q5tiMJL4"/>
+</div>
+<div class="p-8">
+<div class="text-muted-blue mb-4">
+<span class="material-symbols-outlined text-4xl">landscape</span>
+</div>
+<h5 class="font-display text-2xl font-bold mb-3 text-dark-charcoal dark:text-white">Monte Arabí</h5>
+<p class="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
+                                Un viaje a la prehistoria en un entorno natural único. Patrimonio de la Humanidad por sus pinturas rupestres y leyendas místicas.
+                            </p>
+<a class="inline-flex items-center text-muted-blue font-bold hover:gap-2 transition-all" href="#">
+                                Saber más <span class="material-symbols-outlined ml-1">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 3: Culture -->
+<div class="group bg-white dark:bg-dark-charcoal rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 dark:border-gray-800">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute inset-0 bg-deep-brown/10 group-hover:bg-transparent transition-colors z-10"></div>
+<img alt="Culture and festivals in Yecla" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Traditional historic building details in Yecla" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4iXjXTiFX-g5panWVL5AyKiwKOpuopGVwmrNsWO-nV07xBeFkoY64G3amNnrCBl6nYSpdO2__yHhMraPKSvcL0lCBHlBfGmT7uWXzwL6pPuPHEe-kquvtgwygWEFYl4YydS6XPhaMjZD_LRzmKVBQdz-bBKCXa4V-jC5y4-sSO0qPXxXOnxQ8wk8a6Z-Vq8gqo4YBf8YvzLvP4i05PKQG47jAePjsX-S62acx9eT0D5Tuw8fPArmb6DeyxNY4FVpuOrcBMlRnVf0g"/>
+</div>
+<div class="p-8">
+<div class="text-deep-brown mb-4">
+<span class="material-symbols-outlined text-4xl">theater_comedy</span>
+</div>
+<h5 class="font-display text-2xl font-bold mb-3 text-dark-charcoal dark:text-white">Fiestas de la Virgen</h5>
+<p class="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
+                                Vive la tradición de los arcabuces y el fervor de nuestras fiestas patronales, declaradas de Interés Turístico Nacional.
+                            </p>
+<a class="inline-flex items-center text-deep-brown font-bold hover:gap-2 transition-all" href="#">
+                                Saber más <span class="material-symbols-outlined ml-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Download Section -->
+<section class="py-12 px-6 lg:px-12 bg-soft-teal/30 dark:bg-muted-blue/10">
+<div class="max-w-7xl mx-auto">
+<div class="bg-white dark:bg-dark-charcoal p-8 md:p-12 rounded-2xl shadow-lg border border-white dark:border-gray-800">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row items-center gap-10 mb-8">
+<div class="w-full md:w-1/4 flex justify-center">
+<div class="relative w-48 h-64 bg-gray-100 rounded shadow-md transform -rotate-3 hover:rotate-0 transition-transform">
+<div class="absolute inset-2 border border-wine-red/20 rounded flex flex-col items-center justify-center p-4 text-center">
+<span class="material-symbols-outlined text-5xl text-wine-red mb-2">menu_book</span>
+<p class="font-display font-bold text-sm text-wine-red uppercase tracking-wider">Guía Oficial</p>
+<p class="text-[10px] mt-2 text-gray-500">TODO SOBRE YECLA</p>
+</div>
+</div>
+</div>
+<div class="flex-1 text-center md:text-left">
+<h4 class="font-display text-3xl font-bold mb-4 text-dark-charcoal dark:text-white">Guía Turística Completa</h4>
+<p class="text-gray-600 dark:text-gray-400 text-lg mb-8">
+                            Toda la información necesaria para que no te pierdas nada durante tu estancia: mapas, horarios, gastronomía y los rincones más secretos de Yecla.
+                        </p>
+<button onclick="window.open('guia-yecla.pdf', '_blank')" class="bg-primary hover:bg-wine-red text-white inline-flex items-center gap-3 px-8 py-4 rounded-xl font-bold transition-all shadow-lg shadow-wine-red/20">
+<span class="material-symbols-outlined">download</span>
+                            Descargar Guía Completa (PDF)
+                        </button>
+</div>
+</div>
+
+<!-- PDF Viewer Section -->
+<div class="mt-8 border-t border-gray-200 dark:border-gray-700 pt-8">
+<h5 class="font-display text-xl font-bold mb-4 text-dark-charcoal dark:text-white text-center">Vista Previa de la Guía</h5>
+<div class="w-full bg-gray-100 dark:bg-gray-900 rounded-lg overflow-hidden shadow-inner">
+<iframe src="guia-yecla.pdf" class="w-full h-[600px] border-0" title="Guía Turística de Yecla">
+</iframe>
+<p class="text-center text-sm text-gray-500 dark:text-gray-400 py-4">
+                                Si no puedes ver el PDF, <a href="guia-yecla.pdf" target="_blank" class="text-wine-red hover:underline font-bold">haz clic aquí para abrirlo</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Heritage Split Section -->
+<section class="py-24 px-6 lg:px-12 bg-white dark:bg-background-dark">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative rounded-2xl overflow-hidden aspect-[4/5] shadow-2xl">
+<img alt="Historic architecture in Yecla" class="w-full h-full object-cover" data-alt="Ornate historic stone wall details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaQp78K0JH1OInUzpJMjzQHP6GG4wKYn0O-YV6jeimw_8MW-08zmsn7YClCmtTPoMRNIVnTSS2D_uJBjQDOjEj_wacqN5IiABfHmx4YcxgH16HWhjy9czLrPPQ6_sVFlOtwMxLDzy1NHFsiDOBL-RBE7_eAW8s-B9O8aNwfp1uQxZ6d-zHi2P64wLZjDaUKZaSMPADyDsp3xjYyDna58mGuGGOvGGUPwucMk3vm6_3_A_djCYfGWN5yHi0sNeotU13X0KR5JMAp83Z"/>
+<div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-dark-charcoal/80 to-transparent">
+<p class="text-white/80 italic text-lg font-display">"Yecla es el color de la piedra antigua y el sabor del mejor vino."</p>
+</div>
+</div>
+<div class="space-y-8">
+<h4 class="text-wine-red font-display font-bold text-xl uppercase tracking-widest">Nuestra Historia</h4>
+<h3 class="font-display text-4xl md:text-6xl font-black text-dark-charcoal dark:text-white leading-tight">
+                        Siglos de cultura en cada rincón
+                    </h3>
+<p class="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
+                        Desde los asentamientos prehistóricos del Monte Arabí hasta la majestuosidad barroca de la Basílica de la Purísima, Yecla ha sido un crisol de civilizaciones que han dejado su huella en cada calle y cada viñedo.
+                    </p>
+<div class="space-y-4">
+<div class="flex items-start gap-4">
+<div class="bg-soft-teal/40 p-2 rounded-full text-muted-blue">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div>
+<h5 class="font-bold text-dark-charcoal dark:text-white">Patrimonio de la Humanidad</h5>
+<p class="text-gray-500">Reconocido por la UNESCO por su arte rupestre.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-soft-teal/40 p-2 rounded-full text-muted-blue">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div>
+<h5 class="font-bold text-dark-charcoal dark:text-white">Tradición Artesanal</h5>
+<p class="text-gray-500">Cuna del mueble y el diseño de alta calidad.</p>
+</div>
+</div>
+</div>
+<button class="border-2 border-wine-red text-wine-red hover:bg-wine-red hover:text-white px-8 py-3 rounded-lg font-bold transition-all">
+                        Descubre nuestra Historia
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-dark-charcoal text-gray-400 py-20 px-6 lg:px-12">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<div class="space-y-6">
+<div class="flex items-center gap-3 text-white">
+<span class="material-symbols-outlined text-3xl">castle</span>
+<h2 class="font-display font-bold text-xl">Yecla Turismo</h2>
+</div>
+<p class="text-sm leading-relaxed">
+                        Oficina Municipal de Turismo de Yecla. Descubre el encanto del Altiplano murciano, sus vinos, sus fiestas y su gente.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-wine-red transition-colors text-white" href="#">
+<span class="material-symbols-outlined text-xl">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-wine-red transition-colors text-white" href="#">
+<span class="material-symbols-outlined text-xl">camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-wine-red transition-colors text-white" href="#">
+<span class="material-symbols-outlined text-xl">chat</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6">Enlaces Rápidos</h5>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-wine-red transition-colors" href="#">Guía de Bodegas</a></li>
+<li><a class="hover:text-wine-red transition-colors" href="#">Rutas de Senderismo</a></li>
+<li><a class="hover:text-wine-red transition-colors" href="#">Dónde Comer</a></li>
+<li><a class="hover:text-wine-red transition-colors" href="#">Alojamiento</a></li>
+<li><a class="hover:text-wine-red transition-colors" href="#">Calendario de Eventos</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6">Contacto</h5>
+<ul class="space-y-4 text-sm">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-wine-red">location_on</span>
+<span>Plaza Mayor, 1, 30510 Yecla, Murcia, España</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-wine-red">call</span>
+<span>+34 968 75 41 04</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-wine-red">mail</span>
+<span>turismo@yecla.es</span>
+</li>
+</ul>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6">Suscríbete</h5>
+<p class="text-sm mb-4">Recibe las últimas noticias y eventos de Yecla.</p>
+<form class="flex flex-col gap-3">
+<input class="bg-white/5 border-white/10 rounded-lg px-4 py-2 focus:ring-wine-red focus:border-wine-red text-white" placeholder="Tu email" type="email"/>
+<button class="bg-wine-red text-white py-2 rounded-lg font-bold hover:bg-primary transition-colors">Enviar</button>
+</form>
+</div>
+</div>
+<div class="pt-8 border-t border-white/5 text-center text-xs">
+<p>© 2024 Ayuntamiento de Yecla. Todos los derechos reservados.</p>
+</div>
+</div>
+</footer>
+</body></html>
